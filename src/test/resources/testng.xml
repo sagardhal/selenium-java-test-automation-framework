@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="TestSuite" parallel="methods" thread-count="3">
+
+	<test name="SauceDemo Test Suites">
+		<packages>
+			<package name="com.saucedemo.tests" />
+		</packages>
+	</test>
+</suite>

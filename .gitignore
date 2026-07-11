@@ -1,0 +1,33 @@
+# Maven
+target/
+
+# TestNG
+test-output/
+
+# Extent Reports
+reports/
+
+# Logs
+logs/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Screenshots
+screenshots/
+
+# Temporary
+*.log
